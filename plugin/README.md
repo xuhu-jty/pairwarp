@@ -17,5 +17,5 @@ Point any MCP-compatible AI client (Antigravity, Claude, Cursor, Windsurf, VS Co
 ```
 
 - **Discovery**: `https://pairwarp.com/.well-known/mcp.json` · `https://pairwarp.com/llms.txt`
-- **Authentication**: Automatic **OAuth 2.1 (PKCE)** via email OTP, with automatic one-time `login_url` fallback for non-OAuth harnesses.
+- **Authentication**: Automatic **OAuth 2.1 (PKCE)** via email OTP, with automatic one-time `login_url` fallback for non-OAuth clients.
 - **No local CLI or bridge script** is required on the controller side.

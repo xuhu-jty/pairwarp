@@ -1,11 +1,11 @@
 ---
 name: linkdesk-remote
-description: Control a remote computer through PairWarp's zero-install cloud Remote MCP (6-digit pairing, auto-authenticated operator_url, compact UIA Markdown trees + since diffs, find_element, desktop_act with Actionability Auto-Wait, run_steps with atomic UI event wait, single-RTT browser_batch CDP, persistent QuickJS skills, and human handoff). Use when the user provides a 6-digit PairWarp code or asks to operate a paired remote computer.
+description: Control a remote computer through PairWarp's zero-install cloud Remote MCP (6-digit pairing, auto-authenticated operator_url, compact accessibility snapshots + since diffs, find_element, desktop_act with readiness wait, run_steps with event-driven UI wait, single-RTT browser_batch, persistent automation skills, and human handoff). Use when the user provides a 6-digit PairWarp code or asks to operate a paired remote computer.
 ---
 
 # PairWarp Remote
 
-Operate remote desktops safely at maximum speed and minimal token cost. Delegate multi-step remote GUI sessions to the `remote-operator` subagent when available so raw accessibility trees stay out of the main conversation.
+Operate remote desktops safely at high speed and minimal token cost. Delegate multi-step remote GUI sessions to the `remote-operator` subagent when available so raw accessibility trees stay out of the main conversation.
 
 ## Core Loop
 
@@ -18,9 +18,9 @@ Operate remote desktops safely at maximum speed and minimal token cost. Delegate
    - Single action: `desktop_act({ action, element_token, delivery_mode: "background", auto_wait_ms: 1500, observe_since: true })`.
    - Multi-step: `run_steps({ steps, pid, foreground_fallback: true, wait_event: { timeout_ms: 4000 }, observe: { since: "latest" } })`.
    - Event wait: `wait_ui({ pid, timeout_ms: 5000 })` (returns `since: "latest"` diff; respects `retryable: false` on timeout).
-   - Loops/branching: `run_script({ script })` (QuickJS can call both desktop tools and `browser_batch`).
-5. **Fast Off-Screen Browser (`browser_batch`)**:
-   - Call `browser_prepare({ visibility: "background" })` (pre-warmed off-screen in `<5ms`), then run `browser_batch({ steps })` (`navigate`, `wait_selector`, `wait_text`, `click`, `fill`, `type`, `select`, `press_key`, `dialog`, `set_input_files`, `download`, `eval`, `extract`, `sleep`) in a single RTT.
+   - Loops/branching: `run_script({ script })` (sandboxed JavaScript can call both desktop tools and `browser_batch`).
+5. **Managed Background Browser (`browser_batch`)**:
+   - Call `browser_prepare({ visibility: "background" })`, then run `browser_batch({ steps })` (`navigate`, `wait_selector`, `wait_text`, `click`, `fill`, `type`, `select`, `press_key`, `dialog`, `set_input_files`, `download`, `eval`, `extract`, `sleep`) in a single round trip.
    - Switch between silent background and foreground visual mode anytime via `remote_session({ action: "mode", mode: "background" | "present" })`.
 
 ## Security & Human Handoff Rules

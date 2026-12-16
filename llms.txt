@@ -8,7 +8,7 @@ PairWarp lets any AI agent safely control a real remote computer with zero local
 - **MCP Discovery Manifest**: `https://pairwarp.com/.well-known/mcp.json`
 - **OAuth 2.1 Discovery (RFC 9728)**: `https://pairwarp.com/.well-known/oauth-protected-resource`
 - **Web Viewer (Human Co-Control)**: `https://pairwarp.com/viewer/`
-- **Host App Releases (Windows x64)**: `https://github.com/xuhu-jty/pairwarp/releases/latest`
+- **Host App Releases (Windows / macOS / Linux)**: `https://github.com/xuhu-jty/pairwarp/releases/latest`
 
 ### Minimal MCP Client Configuration
 
@@ -24,15 +24,15 @@ PairWarp lets any AI agent safely control a real remote computer with zero local
 
 ## Authentication (Automatic Dual-Insurance)
 
-1. **OAuth 2.1 (Primary)**: OAuth-capable harnesses automatically discover `/.well-known/oauth-protected-resource`, register via DCR, and sign in with passwordless email OTP (PKCE `S256`).
-2. **One-Time Login Link (Fallback)**: Non-OAuth harnesses connect directly (`initialize` + `tools/list`). Calling `remote_connect({ code })` while unauthenticated returns `AUTH_REQUIRED` with a one-time `login_url` (`https://pairwarp.com/oauth/connect?ticket=...`) that binds the user to the active `Mcp-Session-Id` automatically.
+1. **OAuth 2.1 (Primary)**: OAuth-capable clients automatically discover `/.well-known/oauth-protected-resource`, register dynamically, and sign in with passwordless email OTP (PKCE `S256`).
+2. **One-Time Login Link (Fallback)**: Non-OAuth clients connect directly (`initialize` + `tools/list`). Calling `remote_connect({ code })` while unauthenticated returns `AUTH_REQUIRED` with a one-time `login_url` (`https://pairwarp.com/oauth/connect?ticket=...`) that binds the user to the active `Mcp-Session-Id` automatically.
 
 ## Recommended AI Workflow
 
-1. Ask the user for the single-use 6-digit pairing code shown in `PairWarp-Host.exe`.
+1. Ask the user for the single-use 6-digit pairing code shown in the PairWarp Host app.
 2. Call `remote_connect({ code })` and immediately share the returned **`operator_url`** with the user so they can watch live and co-control/take over anytime.
 3. Check persistent skills first via `skills({ action: "list" | "run" })`.
 4. Observe narrowly via `list_windows` -> `desktop_snapshot({ mode: "interactive" | "skeleton", since: "latest" })` (drill down with `root_token`) or `find_element`.
-5. Act cleanly via `desktop_act`, `run_steps` (atomic `wait_event`, `foreground_fallback: true`), `wait_ui` (respect `retryable: false` on timeout), `browser_prepare` + `browser_batch`, and `run_script` (QuickJS).
+5. Act cleanly via `desktop_act`, `run_steps` (with `wait_event`, `foreground_fallback: true`), `wait_ui` (respect `retryable: false` on timeout), `browser_prepare` + `browser_batch`, and `run_script` (sandboxed JavaScript).
 6. Switch between background silent mode and foreground visual mode via `remote_session({ action: "mode", mode: "background" | "present" })`.
 7. Respect security gates: never bypass `SENSITIVE_WINDOW_BLOCKED` or `UAC_SECURE_DESKTOP`; yield on `HUMAN_TAKEOVER_ACTIVE` via `remote_handoff({ action: "wait_resume" })`; stop on `SESSION_KILLED`.
