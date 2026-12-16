@@ -1,0 +1,19 @@
+{
+  "name": "pairwarp-remote",
+  "displayName": "PairWarp Remote",
+  "version": "2.3.0",
+  "description": "Zero-install cloud Remote MCP for controlling remote Windows computers via 6-digit pairing codes with UIA Markdown trees, incremental diffs, single-RTT browser_batch, and QuickJS skills.",
+  "suggestedPrompts": [
+    "Connect to the remote computer with pairing code 123456 and share the live operator link",
+    "Inspect open windows and automate a multi-step GUI flow using desktop_snapshot + run_steps",
+    "Pause for human takeover and wait until I click Resume"
+  ],
+  "license": "MIT",
+  "keywords": [
+    "pairwarp",
+    "remote-desktop",
+    "remote-mcp",
+    "gui-automation",
+    "mcp"
+  ]
+}
