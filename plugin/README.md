@@ -1,21 +1,9 @@
-# PairWarp Remote Plugin
+# PairWarp · AI setup / AI 接入
 
-Zero-install cloud Remote MCP plugin for **PairWarp** (`https://pairwarp.com`).
+[English](../README.md) · [简体中文](../README.zh-CN.md)
 
-## Install (Zero Local CLI, Zero API Key Copy-Paste)
+Send your assistant https://pairwarp.com/llms.txt with the task. Use a client with remote MCP and OAuth. If manual configuration is needed, select Streamable HTTP and enter https://pairwarp.com/mcp?auth=oauth. Sign in with the same account as the controller. Resume the intended session first.
 
-Point any MCP-compatible AI client (Antigravity, Claude, Cursor, Windsurf, VS Code) at:
+把 https://pairwarp.com/llms.txt 和任务发给 AI。需要手动接入时，请在支持远程 MCP 和 OAuth 的客户端选择 Streamable HTTP，填入 https://pairwarp.com/mcp?auth=oauth。使用控制台同一账号登录并授权，优先继续已有会话。
 
-```json
-{
-  "mcpServers": {
-    "pairwarp": {
-      "url": "https://pairwarp.com/mcp"
-    }
-  }
-}
-```
-
-- **Discovery**: `https://pairwarp.com/.well-known/mcp.json` · `https://pairwarp.com/llms.txt`
-- **Authentication**: Automatic **OAuth 2.1 (PKCE)** via email OTP, with automatic one-time `login_url` fallback for non-OAuth clients.
-- **No local CLI or bridge script** is required on the controller side.
+[Operator workflow / 操作指引](../llms.txt)
