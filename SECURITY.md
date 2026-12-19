@@ -1,5 +1,7 @@
 # PairWarp Security Policy
 
+Use an official build and verify its checksum against the matching release. Read its release notes for platform-specific limits. The Windows 2.3.3 portable release uses an Ed25519 signing key with public key `95b86385191f2a643ac87873f1d1490a7b83a3b46cb79a511ed3ca465838794a`. Verify release-manifest.json.sig (hex) against the original manifest bytes, then check the ZIP digest. The Windows preview uses a separate key and feed. A valid feed signature verifies the release through PairWarp’s update key. It does not establish Windows Authenticode publisher identity.
+
 ## Security Guarantees
 
 PairWarp is designed so the controlled computer (乙方) always remains in full authority over remote sessions:

@@ -33,7 +33,9 @@ https://pairwarp.com/llms.txt
 
 ## 选择版本
 
-[稳定版下载](https://pairwarp.com/#download)提供 Windows x64、Linux x64、macOS Intel 和 Apple 芯片版本。各平台的权限要求和功能有差异。新版主界面、人机协作与限时免码连接请使用 [Windows 预览版](https://github.com/xuhu-jty/pairwarp/releases/tag/windows-preview)。将整个 ZIP 解压到可写目录，保留 WebView2Loader.dll，启动 PairWarp-Host.exe。更新签名与 Windows 发布者签名不同。
+[下载 Windows 2.3.3 x64 正式版 ZIP](https://github.com/xuhu-jty/pairwarp/releases/download/v2.3.3/PairWarp-Windows-x64.zip)。支持与 AI 协作输入、在兼容应用中后台操作和限时授权。退出旧版，将整个 ZIP 解压到新的可写文件夹。保留同目录的 WebView2Loader.dll，打开 PairWarp-Host.exe。需要 Microsoft Edge WebView2 运行时。单独的 Update.exe 仅供程序自动更新使用。
+
+此版本使用 Ed25519 签署发布清单和更新程序，暂无 Windows 发布者证书，可能提示未知发布者。预览版继续使用独立更新通道。[Linux x64 和 macOS 2.3.2](https://pairwarp.com/#download) 仍可下载，各平台的功能和权限要求有差异。
 
 <details><summary>高级设置</summary>
 

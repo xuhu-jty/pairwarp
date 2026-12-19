@@ -33,7 +33,9 @@ A compatible assistant can guide you through setup. Use the same PairWarp accoun
 
 ## Pick a release
 
-[Stable desktop downloads](https://pairwarp.com/#download) cover Windows x64, Linux x64 and macOS for Intel and Apple silicon. Platform permissions and features differ. Use the [Windows preview](https://github.com/xuhu-jty/pairwarp/releases/tag/windows-preview) for the new host interface, AI collaboration and temporary access. Extract the entire ZIP into a writable folder and run PairWarp-Host.exe. Keep WebView2Loader.dll with the app. Update signatures do not replace Windows publisher signing.
+[Windows 2.3.3 x64 ZIP](https://github.com/xuhu-jty/pairwarp/releases/download/v2.3.3/PairWarp-Windows-x64.zip) supports shared input with AI, background actions in compatible apps and temporary access. Close older versions. Extract the entire ZIP to a new writable folder, keep WebView2Loader.dll next to PairWarp-Host.exe and launch PairWarp-Host.exe. Microsoft Edge WebView2 Runtime is required. The separate Update.exe asset is for the in-app updater only.
+
+Windows may report an unknown publisher. This build uses Ed25519 for its release manifest and updates and does not have an Authenticode publisher certificate. Existing preview installations stay on their own channel. [Linux x64 and macOS v2.3.2 downloads](https://pairwarp.com/#download) remain available. Platform permissions and features vary.
 
 <details><summary>Advanced setup</summary>
 
