@@ -31,11 +31,21 @@ https://pairwarp.com/llms.txt
 - 后台操作仅适用于支持的窗口。遇到隐私保护或应用不支持时，请先停止并询问机主。
 - 没画面时检查机主确认、暂停状态、录屏权限和网络。等待超时后请用新码连接。
 
+## 五平台支持范围
+
+| 平台 | 支持角色、虚拟副屏与边界 | 获取方式 |
+| --- | --- | --- |
+| **Windows (x64)** | 完整桌面被控端与网页控制台；支持与 AI 协作输入、机主可控 IDD 虚拟副屏（安装 IDD 驱动后绑定独立副屏）+ 零管理员隔离桌面后台浏览器、1/8/24 小时限时免码与 `Ctrl+Alt+Esc` 急停 | [Windows 2.3.5 x64 ZIP](https://github.com/xuhu-jty/pairwarp/releases/download/v2.3.5/PairWarp-Windows-x64.zip) |
+| **macOS (Apple Silicon / Intel)** | 桌面被控端（需系统录屏与辅助功能权限）与网页控制台；支持机主可控原生 `CGVirtualDisplay` 虚拟副屏、机主确认、暂停与急停 | [macOS DMG / TAR.GZ](https://pairwarp.com/#download) |
+| **Linux (x64)** | 桌面被控端（`.deb` / `.tar.gz`，支持 X11；Wayland 下明确提示限制）、机主可控无特权 `Xvfb` 隔离虚拟 X11 屏幕与无界面 `pairwarp-core` | [Linux x64 TAR.GZ / DEB](https://pairwarp.com/#download) |
+| **Android (13+ / API 33+)** | 控端与免 ADB 机主授权被控合一（`android-host-v1`：MediaProjection 共享画面 + 可选机主开启的无障碍控制，锁屏/熄屏/撤销自动断开）+ Android 15 虚拟独立工作屏（`android-apps-v1`） | GitHub Releases (`PairWarp-Android.apk`) |
+| **iOS (16+)** | 完整原生控制端（远程控制 Windows/macOS/Linux/Android）+ **严格仅观看** ReplayKit 屏幕共享（`ios-broadcast-v1`，系统录屏指示可见，遵循 iOS 沙盒规范不提供跨应用触摸注入） | App Store（上架筹备中） |
+
 ## 选择版本
 
-[下载 Windows 2.3.3 x64 正式版 ZIP](https://github.com/xuhu-jty/pairwarp/releases/download/v2.3.3/PairWarp-Windows-x64.zip)。支持与 AI 协作输入、在兼容应用中后台操作和限时授权。退出旧版，将整个 ZIP 解压到新的可写文件夹。保留同目录的 WebView2Loader.dll，打开 PairWarp-Host.exe。需要 Microsoft Edge WebView2 运行时。单独的 Update.exe 仅供程序自动更新使用。
+[下载 Windows 2.3.5 x64 正式版 ZIP](https://github.com/xuhu-jty/pairwarp/releases/download/v2.3.5/PairWarp-Windows-x64.zip)。支持与 AI 协作输入、在兼容应用中后台操作和限时授权。退出旧版，将整个 ZIP 解压到新的可写文件夹。保留同目录的 WebView2Loader.dll，打开 PairWarp-Host.exe。需要 Microsoft Edge WebView2 运行时。单独的 Update.exe 仅供程序自动更新使用。
 
-此版本使用 Ed25519 签署发布清单和更新程序，暂无 Windows 发布者证书，可能提示未知发布者。预览版继续使用独立更新通道。[Linux x64 和 macOS 2.3.2](https://pairwarp.com/#download) 仍可下载，各平台的功能和权限要求有差异。
+此版本使用 Ed25519 签署发布清单和更新程序，暂无 Windows 发布者证书，可能提示未知发布者。预览版继续使用独立更新通道。[Linux x64、macOS、Android 与 iOS 下载及状态](https://pairwarp.com/#download)见官网，各平台的功能和权限要求有差异。
 
 <details><summary>高级设置</summary>
 

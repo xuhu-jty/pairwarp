@@ -31,11 +31,21 @@ A compatible assistant can guide you through setup. Use the same PairWarp accoun
 - For private work, use background mode on supported windows. If a protected window or unsupported app blocks input, stop and ask the owner.
 - No picture? Check approval, host pause, local screen permissions and network. After a timeout, use a fresh code.
 
+## Supported platforms & scopes
+
+| Platform | Role, virtual display & scope | Distribution |
+| --- | --- | --- |
+| **Windows (x64)** | Full desktop host & web controller; shared input with AI, owner-controlled IDD virtual secondary display (`virtual_display_v1` when an IDD driver is installed) + zero-admin isolated hidden-desktop browser workspace, temporary code-free access (1/8/24h), `Ctrl+Alt+Esc` emergency stop | [Windows 2.3.5 x64 ZIP](https://github.com/xuhu-jty/pairwarp/releases/download/v2.3.5/PairWarp-Windows-x64.zip) |
+| **macOS (Apple Silicon & Intel)** | Desktop host (Screen Recording & Accessibility permissions required) & web controller; owner-controlled native `CGVirtualDisplay` secondary virtual monitor, owner approval, pause & emergency stop | [macOS DMG / TAR.GZ](https://pairwarp.com/#download) |
+| **Linux (x64)** | Desktop host (`.deb` / `.tar.gz`, X11; Wayland shows explicit limitation notice), owner-controlled rootless `Xvfb` isolated virtual X11 display, & headless `pairwarp-core` | [Linux x64 TAR.GZ / DEB](https://pairwarp.com/#download) |
+| **Android (13+ / API 33+)** | Unified controller + no-ADB owner-initiated host mode (`android-host-v1`: MediaProjection screen share + optional owner-enabled AccessibilityService control, auto-stop on lock/screen-off/revoke) + Android 15 virtual work screen (`android-apps-v1`) | GitHub Releases (`PairWarp-Android.apk`) |
+| **iOS (16+)** | Full native controller for Windows/macOS/Linux/Android + **strictly view-only** ReplayKit screen share (`ios-broadcast-v1`, visible system broadcast indicator, zero remote touch injection) | App Store (pending review) |
+
 ## Pick a release
 
-[Windows 2.3.3 x64 ZIP](https://github.com/xuhu-jty/pairwarp/releases/download/v2.3.3/PairWarp-Windows-x64.zip) supports shared input with AI, background actions in compatible apps and temporary access. Close older versions. Extract the entire ZIP to a new writable folder, keep WebView2Loader.dll next to PairWarp-Host.exe and launch PairWarp-Host.exe. Microsoft Edge WebView2 Runtime is required. The separate Update.exe asset is for the in-app updater only.
+[Windows 2.3.5 x64 ZIP](https://github.com/xuhu-jty/pairwarp/releases/download/v2.3.5/PairWarp-Windows-x64.zip) supports shared input with AI, background actions in compatible apps and temporary access. Close older versions. Extract the entire ZIP to a new writable folder, keep WebView2Loader.dll next to PairWarp-Host.exe and launch PairWarp-Host.exe. Microsoft Edge WebView2 Runtime is required. The separate Update.exe asset is for the in-app updater only.
 
-Windows may report an unknown publisher. This build uses Ed25519 for its release manifest and updates and does not have an Authenticode publisher certificate. Existing preview installations stay on their own channel. [Linux x64 and macOS v2.3.2 downloads](https://pairwarp.com/#download) remain available. Platform permissions and features vary.
+Windows may report an unknown publisher. This build uses Ed25519 for its release manifest and updates and does not have an Authenticode publisher certificate. Existing preview installations stay on their own channel. [Linux x64, macOS, Android, and iOS downloads/status](https://pairwarp.com/#download) are listed on the official site. Platform permissions and features vary.
 
 <details><summary>Advanced setup</summary>
 

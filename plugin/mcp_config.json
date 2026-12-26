@@ -1,7 +1,7 @@
 {
   "mcpServers": {
     "pairwarp": {
-      "url": "https://pairwarp.com/mcp"
+      "url": "https://pairwarp.com/mcp?auth=oauth"
     }
   }
 }
