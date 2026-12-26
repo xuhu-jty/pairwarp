@@ -16,13 +16,14 @@ Open the desktop app. Share the one-time connection code privately with someone 
 
 Open the console in a browser. Sign in first if you want AI help. In **My devices**, return to the active session or pick an approved device. For first use, enter the owner's six-digit code and wait for approval. A guest connection cannot add AI in place. End it and reconnect after signing in.
 
-**Ask AI to help**
+**Ask AI to help (local free or remote)**
 
-Send your assistant this official link and tell it the task.
+- **On this computer (free, zero cloud relay, zero quota)**: Open PairWarp → **Settings → Local AI Direct (Free)** → click **Connect Local AI**. Your AI client runs the compiled PairWarp binary (`PairWarp-Host --mcp`) and handles requests like "connect locally" without touching the cloud or spending quota.
+- **Across devices (remote)**: Send your assistant this official link and tell it the task:
 
 https://pairwarp.com/llms.txt
 
-A compatible assistant can guide you through setup. Use the same PairWarp account in both places. Enter email verification codes only on the official sign-in page. Never send them to AI. The guide alone grants no access.
+Both local and remote share the exact same 13-tool Protocol v3 MCP surface and owner safety controls. Use the same PairWarp account for cloud remote sessions. Enter email verification codes only on the official sign-in page. Never send them to AI. The guide alone grants no access.
 
 ## Stay in control
 
@@ -35,7 +36,7 @@ A compatible assistant can guide you through setup. Use the same PairWarp accoun
 
 | Platform | Role, virtual display & scope | Distribution |
 | --- | --- | --- |
-| **Windows (x64)** | Full desktop host & web controller; shared input with AI, owner-controlled IDD virtual secondary display (`virtual_display_v1` when an IDD driver is installed) + zero-admin isolated hidden-desktop browser workspace, temporary code-free access (1/8/24h), `Ctrl+Alt+Esc` emergency stop | [Windows 2.3.5 x64 ZIP](https://github.com/xuhu-jty/pairwarp/releases/download/v2.3.5/PairWarp-Windows-x64.zip) |
+| **Windows (x64)** | Full desktop host & web controller; unified free local AI direct control (`PairWarp-Host.exe --mcp`, zero cloud quota) + remote control, shared input with AI, owner-controlled IDD virtual secondary display (`virtual_display_v1` when an IDD driver is installed) + zero-admin isolated hidden-desktop browser workspace, temporary code-free access (1/8/24h), `Ctrl+Alt+Esc` emergency stop | [Windows 3.1.0 x64 ZIP](https://github.com/xuhu-jty/pairwarp/releases/download/v3.1.0/PairWarp-Windows-x64.zip) |
 | **macOS (Apple Silicon & Intel)** | Desktop host (Screen Recording & Accessibility permissions required) & web controller; owner-controlled native `CGVirtualDisplay` secondary virtual monitor, owner approval, pause & emergency stop | [macOS DMG / TAR.GZ](https://pairwarp.com/#download) |
 | **Linux (x64)** | Desktop host (`.deb` / `.tar.gz`, X11; Wayland shows explicit limitation notice), owner-controlled rootless `Xvfb` isolated virtual X11 display, & headless `pairwarp-core` | [Linux x64 TAR.GZ / DEB](https://pairwarp.com/#download) |
 | **Android (13+ / API 33+)** | Unified controller + no-ADB owner-initiated host mode (`android-host-v1`: MediaProjection screen share + optional owner-enabled AccessibilityService control, auto-stop on lock/screen-off/revoke) + Android 15 virtual work screen (`android-apps-v1`) | GitHub Releases (`PairWarp-Android.apk`) |
@@ -43,7 +44,7 @@ A compatible assistant can guide you through setup. Use the same PairWarp accoun
 
 ## Pick a release
 
-[Windows 2.3.5 x64 ZIP](https://github.com/xuhu-jty/pairwarp/releases/download/v2.3.5/PairWarp-Windows-x64.zip) supports shared input with AI, background actions in compatible apps and temporary access. Close older versions. Extract the entire ZIP to a new writable folder, keep WebView2Loader.dll next to PairWarp-Host.exe and launch PairWarp-Host.exe. Microsoft Edge WebView2 Runtime is required. The separate Update.exe asset is for the in-app updater only.
+[Windows 3.1.0 x64 ZIP](https://github.com/xuhu-jty/pairwarp/releases/download/v3.1.0/PairWarp-Windows-x64.zip) supports both free local AI direct control (0 cloud quota) and remote access with shared input, background actions in compatible apps, and temporary access. Close older versions. Extract the entire ZIP to a new writable folder, keep WebView2Loader.dll next to PairWarp-Host.exe and launch PairWarp-Host.exe. Microsoft Edge WebView2 Runtime is required. The separate Update.exe asset is for the in-app updater only.
 
 Windows may report an unknown publisher. This build uses Ed25519 for its release manifest and updates and does not have an Authenticode publisher certificate. Existing preview installations stay on their own channel. [Linux x64, macOS, Android, and iOS downloads/status](https://pairwarp.com/#download) are listed on the official site. Platform permissions and features vary.
 

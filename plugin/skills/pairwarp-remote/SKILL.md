@@ -17,11 +17,12 @@ Tools are unlocked dynamically from the connected device's `DeviceCapabilities`:
 
 ## Core Loop
 
-1. **Discover & Connect**:
+1. **Discover & Connect (One App, Local Free + Cloud Remote)**:
    - Start with `remote_session({ action: "overview" })`. Reuse an intended active session first (`remote_connect({ reuse: true, session_id })`).
-   - Connect to an online authorized device with `remote_connect({ device_id })`, or use a fresh 6-digit owner pairing code (`remote_connect({ code })`).
+   - When the user asks to control **this computer / local machine**, call `remote_connect({ target: "local" })` (routed directly to the local PairWarp app via `PairWarp-Host --mcp` — **zero cloud relay, zero quota cost, works offline**).
+   - For **remote devices**, connect to an online authorized device with `remote_connect({ device_id })`, or use a fresh 6-digit owner pairing code (`remote_connect({ code })`).
    - When `status == "awaiting_owner"`, share the 6-char session check ID with the operator/owner and wait via `remote_handoff({ action: "wait_resume", timeout_sec: 60 })`.
-   - Call `remote_session({ action: "status" })` to inspect `capabilities`, `unlocked_tools`, `control_mode`, `owner_mode`, `video_source`, and current `mode_epoch`.
+   - Call `remote_session({ action: "status" })` to inspect `capabilities`, `unlocked_tools`, `control_mode`, `owner_mode`, `video_source`, `transport`, and current `mode_epoch`.
 
 2. **Observe Narrowly & Diff (Unified Virtual DOM)**:
    - Use `observe({ mode: "auto", pid, window_id })` or `observe({ mode: "vision_dom", pid, window_id })` to get a unified Virtual DOM (`choice` numbers + `role`, `label`, `bbox`, `center`, `source`, `mode_epoch`).

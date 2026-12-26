@@ -16,13 +16,14 @@
 
 浏览器打开控制台。需要 AI 协作请先登录。从「我的设备」返回当前会话，或选择已授权的电脑。首次连接请填写对方电脑上的 6 位连接码，等待机主确认。访客会话无法中途加入 AI，需要先结束，再登录并重新连接。
 
-**让 AI 帮我操作**
+**让 AI 帮我操作（本机免费直连 + 远程统一）**
 
-把下面的官方链接发给 AI，再说明任务。
+- **控制本机（永久免费，不经云端、不扣额度）**：打开 PairWarp → **设置 → 本机 AI 直连（免费）** → 点击 **「一键接入本机 AI」**。你的 AI 客户端会直接调用已编译的 PairWarp 主程序（`PairWarp-Host --mcp`），说“连接本机”即可离线直连，零服务器中继费用。
+- **跨设备远程**：把下面的官方链接发给 AI，再说明任务：
 
 https://pairwarp.com/llms.txt
 
-支持的客户端会引导你配置。控制台和 AI 应用请登录同一个 PairWarp 账号。邮箱验证码只填在官方登录页，不能发给 AI。分享链接本身不会授权。
+本机与远程共用同一套 13 工具 MCP 协议与机主安全护栏。远程连接时请在控制台和 AI 应用登录同一个 PairWarp 账号。邮箱验证码只填在官方登录页，不能发给 AI。分享链接本身不会授权。
 
 ## 协作与安全
 
@@ -35,7 +36,7 @@ https://pairwarp.com/llms.txt
 
 | 平台 | 支持角色、虚拟副屏与边界 | 获取方式 |
 | --- | --- | --- |
-| **Windows (x64)** | 完整桌面被控端与网页控制台；支持与 AI 协作输入、机主可控 IDD 虚拟副屏（安装 IDD 驱动后绑定独立副屏）+ 零管理员隔离桌面后台浏览器、1/8/24 小时限时免码与 `Ctrl+Alt+Esc` 急停 | [Windows 2.3.5 x64 ZIP](https://github.com/xuhu-jty/pairwarp/releases/download/v2.3.5/PairWarp-Windows-x64.zip) |
+| **Windows (x64)** | 完整桌面被控端与网页控制台；同一程序支持本机 AI 免费直连（`PairWarp-Host.exe --mcp`，不扣云端额度）与远程协作输入、机主可控 IDD 虚拟副屏（安装 IDD 驱动后绑定独立副屏）+ 零管理员隔离桌面后台浏览器、1/8/24 小时限时免码与 `Ctrl+Alt+Esc` 急停 | [Windows 3.1.0 x64 ZIP](https://github.com/xuhu-jty/pairwarp/releases/download/v3.1.0/PairWarp-Windows-x64.zip) |
 | **macOS (Apple Silicon / Intel)** | 桌面被控端（需系统录屏与辅助功能权限）与网页控制台；支持机主可控原生 `CGVirtualDisplay` 虚拟副屏、机主确认、暂停与急停 | [macOS DMG / TAR.GZ](https://pairwarp.com/#download) |
 | **Linux (x64)** | 桌面被控端（`.deb` / `.tar.gz`，支持 X11；Wayland 下明确提示限制）、机主可控无特权 `Xvfb` 隔离虚拟 X11 屏幕与无界面 `pairwarp-core` | [Linux x64 TAR.GZ / DEB](https://pairwarp.com/#download) |
 | **Android (13+ / API 33+)** | 控端与免 ADB 机主授权被控合一（`android-host-v1`：MediaProjection 共享画面 + 可选机主开启的无障碍控制，锁屏/熄屏/撤销自动断开）+ Android 15 虚拟独立工作屏（`android-apps-v1`） | GitHub Releases (`PairWarp-Android.apk`) |
@@ -43,7 +44,7 @@ https://pairwarp.com/llms.txt
 
 ## 选择版本
 
-[下载 Windows 2.3.5 x64 正式版 ZIP](https://github.com/xuhu-jty/pairwarp/releases/download/v2.3.5/PairWarp-Windows-x64.zip)。支持与 AI 协作输入、在兼容应用中后台操作和限时授权。退出旧版，将整个 ZIP 解压到新的可写文件夹。保留同目录的 WebView2Loader.dll，打开 PairWarp-Host.exe。需要 Microsoft Edge WebView2 运行时。单独的 Update.exe 仅供程序自动更新使用。
+[下载 Windows 3.1.0 x64 正式版 ZIP](https://github.com/xuhu-jty/pairwarp/releases/download/v3.1.0/PairWarp-Windows-x64.zip)。同一程序同时支持本机 AI 免费直连（0 额度消耗）与远程协作输入、在兼容应用中后台操作和限时授权。退出旧版，将整个 ZIP 解压到新的可写文件夹。保留同目录的 WebView2Loader.dll，打开 PairWarp-Host.exe。需要 Microsoft Edge WebView2 运行时。单独的 Update.exe 仅供程序自动更新使用。
 
 此版本使用 Ed25519 签署发布清单和更新程序，暂无 Windows 发布者证书，可能提示未知发布者。预览版继续使用独立更新通道。[Linux x64、macOS、Android 与 iOS 下载及状态](https://pairwarp.com/#download)见官网，各平台的功能和权限要求有差异。
 
