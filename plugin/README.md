@@ -4,7 +4,7 @@ One compiled PairWarp app serves both **free zero-relay local control** and **cl
 
 ## Option 1: Local Free + Remote Unified Entry (`PairWarp-Host --mcp`)
 
-Install [PairWarp](https://github.com/xuhu-jty/pairwarp/releases), open **Settings → Local AI Direct (Free)**, and click **Connect Local AI**. PairWarp automatically merges this config into detected AI clients (Cursor, Claude Desktop):
+Install [PairWarp](https://github.com/xuhu-jty/pairwarp/releases) and click **One-click setup** right on the home screen. PairWarp auto-detects and configures up to **8 popular AI clients** (Antigravity, Codex CLI, Claude Code, Claude Desktop, OpenCode, Cursor, Gemini CLI, Windsurf) with atomic backup and Operator Skill sync:
 
 ```json
 {

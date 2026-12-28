@@ -18,12 +18,12 @@ Open the console in a browser. Sign in first if you want AI help. In **My device
 
 **Ask AI to help (local free or remote)**
 
-- **On this computer (free, zero cloud relay, zero quota)**: Open PairWarp → **Settings → Local AI Direct (Free)** → click **Connect Local AI**. Your AI client runs the compiled PairWarp binary (`PairWarp-Host --mcp`) and handles requests like "connect locally" without touching the cloud or spending quota.
+- **On this computer (free, zero cloud relay, zero quota)**: Open PairWarp — the home screen auto-detects up to 8 AI clients (Antigravity, Codex CLI, Claude Code, Claude Desktop, OpenCode, Cursor, Gemini CLI, Windsurf). Click **One-click setup** to configure `PairWarp-Host --mcp` + Operator Skill with zero manual JSON/TOML edits, then call `remote_connect({ target: "local" })`.
 - **Across devices (remote)**: Send your assistant this official link and tell it the task:
 
 https://pairwarp.com/llms.txt
 
-Both local and remote share the exact same 13-tool Protocol v3 MCP surface and owner safety controls. Use the same PairWarp account for cloud remote sessions. Enter email verification codes only on the official sign-in page. Never send them to AI. The guide alone grants no access.
+Key v3.3.1 capabilities: lossless **4:4:4 focal text clarity** (zero paywall on P2P; clarity-first relay budgeting), **red-box login/CAPTCHA handoff** (`remote_handoff` with structured `kind`/`actor`/`title`/`instruction`/`target_bbox`/`mask_sensitive`), **2–3 ms live voice/text steering** (local `Alt+Space`/`Alt+K` capsule + remote Viewer steer bar), and **WinRT OCR + warm QuickJS local scripts** (`pw.ocr()`, `pw.waitUi()`, `pw.stepLabel()`, `skills` with `app_id`/`window_signature`). Both local and remote share the exact same 13-tool Protocol v3 MCP surface and owner safety controls. Use the same PairWarp account for cloud remote sessions. Enter email verification codes only on the official sign-in page. Never send them to AI. The guide alone grants no access.
 
 ## Stay in control
 
@@ -36,7 +36,7 @@ Both local and remote share the exact same 13-tool Protocol v3 MCP surface and o
 
 | Platform | Role, virtual display & scope | Distribution |
 | --- | --- | --- |
-| **Windows (x64)** | Full desktop host & web controller; unified free local AI direct control (`PairWarp-Host.exe --mcp`, zero cloud quota) + remote control, shared input with AI, owner-controlled IDD virtual secondary display (`virtual_display_v1` when an IDD driver is installed) + zero-admin isolated hidden-desktop browser workspace, temporary code-free access (1/8/24h), `Ctrl+Alt+Esc` emergency stop | [Windows 3.3.0 x64 ZIP](https://github.com/xuhu-jty/pairwarp/releases/download/v3.3.0/PairWarp-Windows-x64.zip) |
+| **Windows (x64)** | Full desktop host & web controller; unified free local AI direct control (`PairWarp-Host.exe --mcp`, zero cloud quota) + remote control, shared input with AI, owner-controlled IDD virtual secondary display (`virtual_display_v1` when an IDD driver is installed) + zero-admin isolated hidden-desktop browser workspace, temporary code-free access (1/8/24h), `Ctrl+Alt+Esc` emergency stop | [Windows 3.3.1 x64 ZIP](https://github.com/xuhu-jty/pairwarp/releases/download/v3.3.1/PairWarp-Windows-x64.zip) |
 | **macOS (Apple Silicon & Intel)** | Desktop host (Screen Recording & Accessibility permissions required) & web controller; owner-controlled native `CGVirtualDisplay` secondary virtual monitor, owner approval, pause & emergency stop | [macOS DMG / TAR.GZ](https://pairwarp.com/#download) |
 | **Linux (x64)** | Desktop host (`.deb` / `.tar.gz`, X11; Wayland shows explicit limitation notice), owner-controlled rootless `Xvfb` isolated virtual X11 display, & headless `pairwarp-core` | [Linux x64 TAR.GZ / DEB](https://pairwarp.com/#download) |
 | **Android (13+ / API 33+)** | Unified controller + no-ADB owner-initiated host mode (`android-host-v1`: MediaProjection screen share + optional owner-enabled AccessibilityService control, auto-stop on lock/screen-off/revoke) + Android 15 virtual work screen (`android-apps-v1`) | GitHub Releases (`PairWarp-Android.apk`) |
@@ -44,7 +44,7 @@ Both local and remote share the exact same 13-tool Protocol v3 MCP surface and o
 
 ## Pick a release
 
-[Windows 3.3.0 x64 ZIP](https://github.com/xuhu-jty/pairwarp/releases/download/v3.3.0/PairWarp-Windows-x64.zip) supports both free local AI direct control (0 cloud quota) and remote access with shared input, background actions in compatible apps, and temporary access. Close older versions. Extract the entire ZIP to a new writable folder, keep WebView2Loader.dll next to PairWarp-Host.exe and launch PairWarp-Host.exe. Microsoft Edge WebView2 Runtime is required. The separate Update.exe asset is for the in-app updater only.
+[Windows 3.3.1 x64 ZIP](https://github.com/xuhu-jty/pairwarp/releases/download/v3.3.1/PairWarp-Windows-x64.zip) supports both free local AI direct control (0 cloud quota) and remote access with shared input, background actions in compatible apps, and temporary access. Close older versions. Extract the entire ZIP to a new writable folder, keep WebView2Loader.dll next to PairWarp-Host.exe and launch PairWarp-Host.exe. Microsoft Edge WebView2 Runtime is required. The separate Update.exe asset is for the in-app updater only.
 
 Windows may report an unknown publisher. This build uses Ed25519 for its release manifest and updates and does not have an Authenticode publisher certificate. Existing preview installations stay on their own channel. [Linux x64, macOS, Android, and iOS downloads/status](https://pairwarp.com/#download) are listed on the official site. Platform permissions and features vary.
 

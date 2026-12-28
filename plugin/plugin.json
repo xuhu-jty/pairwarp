@@ -1,12 +1,12 @@
 {
   "name": "pairwarp-remote",
   "displayName": "PairWarp Remote",
-  "version": "2.3.3-rc.8",
+  "version": "3.3.1",
   "description": "Use PairWarp to assist on authorized devices. Work alongside an operator, use focused accessibility and browser controls, and verify each change.",
   "suggestedPrompts": [
     "Find my approved devices and ask which one to connect to",
-    "Inspect open windows and automate a multi-step GUI flow using desktop_snapshot + run_steps",
-    "Give me the private operator link so I can help while the assistant works"
+    "Observe open windows with compact WinRT OCR and compile a guarded run_script workflow using pw.ocr() and pw.stepLabel()",
+    "Pause with a structured remote_handoff card and red-box target_bbox whenever login, QR scan, CAPTCHA, or payment is needed"
   ],
   "license": "MIT",
   "keywords": [
