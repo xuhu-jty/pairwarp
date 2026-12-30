@@ -23,7 +23,7 @@ Open the console in a browser. Sign in first if you want AI help. In **My device
 
 https://pairwarp.com/llms.txt
 
-Key v3.3.1 capabilities: lossless **4:4:4 focal text clarity** (P2P + basic TURN relay included for free signed-in accounts), **on-screen visible login/CAPTCHA handoff** (`remote_handoff` highlighting the target region on screen without stealing focus), **simultaneous human + AI shared control** (AI yields automatically while the human operates), and **WinRT/PP-OCRv5 + warm QuickJS local scripts** (`pw.ocr()`, `pw.waitUi()`, `pw.stepLabel()`, `skills`). Both local and remote share the exact same 13-tool Protocol v3 MCP surface and owner safety controls. Use the same PairWarp account for cloud remote sessions. Enter email verification codes only on the official sign-in page. Never send them to AI. The guide alone grants no access.
+Key v3.3.1 capabilities: full-feature parity across Free & Pro including lossless **4K 4:4:4 focal text clarity** and **regional TURN relay** (local `--mcp` is free forever; cloud plans scale purely by monthly approved sessions & concurrency), **on-screen visible login/CAPTCHA handoff** (`remote_handoff` highlighting the target region on screen without stealing focus), **simultaneous human + AI shared control** (AI yields automatically while the human operates), and **WinRT/PP-OCRv5 + warm QuickJS local scripts** (`pw.ocr()`, `pw.waitUi()`, `pw.stepLabel()`, `skills`). Both local and remote share the exact same 13-tool Protocol v3 MCP surface and owner safety controls. Use the same PairWarp account for cloud remote sessions. Enter email verification codes only on the official sign-in page. Never send them to AI. The guide alone grants no access.
 
 ## Stay in control
 
