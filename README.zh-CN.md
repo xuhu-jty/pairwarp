@@ -18,12 +18,12 @@
 
 **让 AI 帮我操作（本机免费直连 + 远程统一）**
 
-- **控制本机（永久免费，不经云端、不扣额度）**：打开 PairWarp，首屏自动探测 **8 大主流 AI 客户端**（Antigravity、Codex CLI、Claude Code、Claude Desktop、OpenCode、Cursor、Gemini CLI、Windsurf），点击 **「一键接入」** 自动写入 `PairWarp-Host --mcp` 配置与 Operator Skill，零手改文件、零额外 AI 收费；说“连接本机”即可离线直连。
+- **控制本机（永久免费，不经云端、不扣额度）**：打开 PairWarp，点击首屏 **「本机 AI 直连（免费）」→「一键接入本机 AI」**，自动为已安装的 **8 大主流 AI 客户端**（Antigravity、Codex CLI、Claude Code、Claude Desktop、OpenCode、Cursor、Gemini CLI、Windsurf）写入 `PairWarp-Host --mcp` 配置与 Operator Skill，零手改文件、零额外 AI 收费；说“连接本机”即可离线直连。
 - **跨设备远程**：把下面的官方链接发给 AI，再说明任务：
 
 https://pairwarp.com/llms.txt
 
-v3.3.1 核心升级：**4:4:4 无损文字极清**（P2P 直连无画质墙、弱网中继保字优先）、**双向登录/验证码红框指路与一键交回**（结构化 `remote_handoff`）、**实时语音/文字 2–3 ms 急刹纠偏**（本机 `Alt+Space`/`Alt+K` 浮条 + 远程纠偏栏），以及 **WinRT OCR + 热态 QuickJS 本地脚本闭环**（载荷缩减 79%，`skills` 自愈宏）。本机与远程共用同一套 13 工具 MCP 协议与机主安全护栏。远程连接时请在控制台和 AI 应用登录同一个 PairWarp 账号。邮箱验证码只填在官方登录页，不能发给 AI。分享链接本身不会授权。
+v3.3.1 核心能力：**4:4:4 极清文字传输**（P2P 直连 + 免费登录账号含基础 TURN 穿透）、**屏幕可见区域透明穿透红框交接**（结构化 `remote_handoff`，遇登录/扫码/验证码直接在目标位置提示人工操作）、**人机同屏同时协作**（人工操作时 AI 自动让位），以及 **本地 OCR + 热态 QuickJS 脚本批处理**。本机与远程共用同一套 13 工具 MCP 协议与机主安全护栏。远程连接时请在控制台和 AI 应用登录同一个 PairWarp 账号。邮箱验证码只填在官方登录页，不能发给 AI。分享链接本身不会授权。
 
 ## 协作与安全
 
@@ -44,9 +44,9 @@ v3.3.1 核心升级：**4:4:4 无损文字极清**（P2P 直连无画质墙、�
 
 ## 选择版本
 
-[下载 Windows 3.3.1 x64 正式版 ZIP](https://github.com/xuhu-jty/pairwarp/releases/download/v3.3.1/PairWarp-Windows-x64.zip)。同一程序同时支持本机 AI 免费直连（0 额度消耗）与远程协作输入、在兼容应用中后台操作和限时授权。退出旧版，将整个 ZIP 解压到新的可写文件夹。保留同目录的 WebView2Loader.dll，打开 PairWarp-Host.exe。需要 Microsoft Edge WebView2 运行时。单独的 Update.exe 仅供程序自动更新使用。
+[下载 Windows 3.3.1 x64 正式版 ZIP](https://github.com/xuhu-jty/pairwarp/releases/download/v3.3.1/PairWarp-Windows-x64.zip)。同一程序同时支持本机 AI 免费直连（0 额度消耗）与远程协作输入、在兼容应用中后台操作和限时授权。退出旧版，将 `PairWarp-Host.exe` 解压到新的可写文件夹直接双击运行（真单文件无需额外 DLL，使用 Windows 自带 Microsoft Edge WebView2 运行时）。单独的 Update.exe 仅供程序自动更新使用。
 
-此版本使用 Ed25519 签署发布清单和更新程序，暂无 Windows 发布者证书，可能提示未知发布者。预览版继续使用独立更新通道。[Linux x64、macOS、Android 与 iOS 下载及状态](https://pairwarp.com/#download)见官网，各平台的功能和权限要求有差异。
+此版本使用离线 Ed25519 公钥签名校验发布清单与自动更新，暂未内置商业 Windows 发布者证书；首次运行若提示未知发布者，请点击「更多信息」→「仍要运行」。预览版继续使用独立更新通道。[Linux x64、macOS、Android 与 iOS 下载及状态](https://pairwarp.com/#download)见官网，各平台的功能和权限要求有差异。
 
 <details><summary>高级设置</summary>
 

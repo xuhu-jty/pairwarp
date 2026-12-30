@@ -1,10 +1,10 @@
 # PairWarp MCP (Unified Local + Remote · Protocol v3)
 
-One compiled PairWarp app serves both **free zero-relay local control** and **cloud remote control** using the exact same **13-tool Protocol v3 MCP catalog** — no Node.js scripts or exposed source code required.
+One compiled PairWarp app (`PairWarp-Host --mcp`) serves both **free zero-relay local control** and **cloud remote control** using the exact same **13-tool Protocol v3 MCP catalog** — no Node.js launcher scripts or exposed source code required.
 
 ## Option 1: Local Free + Remote Unified Entry (`PairWarp-Host --mcp`)
 
-Install [PairWarp](https://github.com/xuhu-jty/pairwarp/releases) and click **One-click setup** right on the home screen. PairWarp auto-detects and configures up to **8 popular AI clients** (Antigravity, Codex CLI, Claude Code, Claude Desktop, OpenCode, Cursor, Gemini CLI, Windsurf) with atomic backup and Operator Skill sync:
+Install [PairWarp](https://github.com/xuhu-jty/pairwarp/releases), open the app, and click **Local AI Direct (Free)** → **Connect Local AI**. PairWarp auto-detects and mounts up to **8 popular AI clients** (Antigravity, Codex CLI, Claude Code, Claude Desktop, OpenCode, Cursor, Gemini CLI, Windsurf) with atomic `.pairwarp.bak` backup and Operator Skill installation:
 
 ```json
 {
@@ -40,4 +40,4 @@ For cloud-only AI clients that support Streamable HTTP and browser-based OAuth:
 3. Open the private `operator_url` to watch and help. Pause AI to take over; only the owner can resume from a local pause.
 4. To withdraw AI access, open [the controller](https://pairwarp.com/viewer/) → **Account → AI Setup → Sign out all AI clients**.
 
-See [the operator workflow](skills/pairwarp-remote/SKILL.md) and [the service guide](https://pairwarp.com/llms.txt). PairWarp contains zero built-in AI models or API keys.
+See [the operator workflow](skills/pairwarp-remote/SKILL.md) and [the service guide](https://pairwarp.com/llms.txt). PairWarp ships zero hardcoded API keys or bundled proprietary models.

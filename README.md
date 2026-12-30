@@ -18,12 +18,12 @@ Open the console in a browser. Sign in first if you want AI help. In **My device
 
 **Ask AI to help (local free or remote)**
 
-- **On this computer (free, zero cloud relay, zero quota)**: Open PairWarp — the home screen auto-detects up to 8 AI clients (Antigravity, Codex CLI, Claude Code, Claude Desktop, OpenCode, Cursor, Gemini CLI, Windsurf). Click **One-click setup** to configure `PairWarp-Host --mcp` + Operator Skill with zero manual JSON/TOML edits, then call `remote_connect({ target: "local" })`.
+- **On this computer (free, zero cloud relay, zero quota)**: Open PairWarp and click **Local AI Direct (Free)** → **Connect Local AI** to configure `PairWarp-Host --mcp` + Operator Skill across Antigravity, Codex CLI, Claude Code, Claude Desktop, OpenCode, Cursor, Gemini CLI, and Windsurf with zero manual JSON/TOML edits, then call `remote_connect({ target: "local" })`.
 - **Across devices (remote)**: Send your assistant this official link and tell it the task:
 
 https://pairwarp.com/llms.txt
 
-Key v3.3.1 capabilities: lossless **4:4:4 focal text clarity** (zero paywall on P2P; clarity-first relay budgeting), **red-box login/CAPTCHA handoff** (`remote_handoff` with structured `kind`/`actor`/`title`/`instruction`/`target_bbox`/`mask_sensitive`), **2–3 ms live voice/text steering** (local `Alt+Space`/`Alt+K` capsule + remote Viewer steer bar), and **WinRT OCR + warm QuickJS local scripts** (`pw.ocr()`, `pw.waitUi()`, `pw.stepLabel()`, `skills` with `app_id`/`window_signature`). Both local and remote share the exact same 13-tool Protocol v3 MCP surface and owner safety controls. Use the same PairWarp account for cloud remote sessions. Enter email verification codes only on the official sign-in page. Never send them to AI. The guide alone grants no access.
+Key v3.3.1 capabilities: lossless **4:4:4 focal text clarity** (P2P + basic TURN relay included for free signed-in accounts), **on-screen visible login/CAPTCHA handoff** (`remote_handoff` highlighting the target region on screen without stealing focus), **simultaneous human + AI shared control** (AI yields automatically while the human operates), and **WinRT/PP-OCRv5 + warm QuickJS local scripts** (`pw.ocr()`, `pw.waitUi()`, `pw.stepLabel()`, `skills`). Both local and remote share the exact same 13-tool Protocol v3 MCP surface and owner safety controls. Use the same PairWarp account for cloud remote sessions. Enter email verification codes only on the official sign-in page. Never send them to AI. The guide alone grants no access.
 
 ## Stay in control
 
@@ -44,9 +44,9 @@ Key v3.3.1 capabilities: lossless **4:4:4 focal text clarity** (zero paywall on 
 
 ## Pick a release
 
-[Windows 3.3.1 x64 ZIP](https://github.com/xuhu-jty/pairwarp/releases/download/v3.3.1/PairWarp-Windows-x64.zip) supports both free local AI direct control (0 cloud quota) and remote access with shared input, background actions in compatible apps, and temporary access. Close older versions. Extract the entire ZIP to a new writable folder, keep WebView2Loader.dll next to PairWarp-Host.exe and launch PairWarp-Host.exe. Microsoft Edge WebView2 Runtime is required. The separate Update.exe asset is for the in-app updater only.
+[Windows 3.3.1 x64 ZIP](https://github.com/xuhu-jty/pairwarp/releases/download/v3.3.1/PairWarp-Windows-x64.zip) supports both free local AI direct control (0 cloud quota) and remote access with shared input, background actions in compatible apps, and temporary access. Close older versions. Extract PairWarp-Host.exe to a new writable folder and launch it directly (single executable using Windows built-in Microsoft Edge WebView2 Runtime, zero external DLLs). The separate Update.exe asset is for the in-app updater only.
 
-Windows may report an unknown publisher. This build uses Ed25519 for its release manifest and updates and does not have an Authenticode publisher certificate. Existing preview installations stay on their own channel. [Linux x64, macOS, Android, and iOS downloads/status](https://pairwarp.com/#download) are listed on the official site. Platform permissions and features vary.
+Windows may report an unknown publisher on first launch (click **More info** → **Run anyway**). This build verifies its release manifest and automatic updates offline with Ed25519 signatures and does not yet bundle a commercial Authenticode publisher certificate. Existing preview installations stay on their own channel. [Linux x64, macOS, Android, and iOS downloads/status](https://pairwarp.com/#download) are listed on the official site. Platform permissions and features vary.
 
 <details><summary>Advanced setup</summary>
 
